@@ -91,6 +91,21 @@ The model classifies each 10-packet window by what is in it, so the sensor must
 actually receive the attack traffic (see the capture note in
 [`CAPTURE_AND_CLASSIFY.md`](CAPTURE_AND_CLASSIFY.md)).
 
+Two things worth knowing about real traffic:
+
+- **A window does not have to be pure attack — a minority of victim replies is fine.**
+  The CICIoT2023 training pcaps themselves are not one-directional: on a checked flood
+  capture ~4% of packets were the victim's replies (ACK/RST/…) and ~8% of the 10-packet
+  windows held at least one reply, yet all were labelled as the flood. So the model was
+  trained to still call a window an attack when a few replies or background packets are
+  mixed in — you do **not** need to stop devices from replying in production.
+- **What matters is that the attack is the *majority* of each window, which real floods
+  are by volume.** A genuine flood out-paces the victim's replies, so windows stay
+  attack-dominant on their own. Detection only degrades when replies/background become
+  the majority of a window — a low-rate or mis-placed capture problem — so deploy on a
+  mirror/SPAN port (to see the full attack) and rely on volume, rather than trying to
+  suppress replies.
+
 ---
 
 ## 4. Run it live
