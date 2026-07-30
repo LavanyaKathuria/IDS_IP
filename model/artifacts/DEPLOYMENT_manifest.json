@@ -1,0 +1,29 @@
+{
+  "model": "flat port-agnostic DecisionTree (single stage, no benign gate)",
+  "trained_on": "extractor features (Path A) from CICIoT2023 multi-session pcaps + own balanced captures",
+  "classes": "BenignTraffic + 24 attack classes (25 total)",
+  "scaler": "NONE (DecisionTree is scale-invariant; preprocessing = feature engineering + NaN/inf->0)",
+  "pipeline": [
+    "raw 46 features",
+    "fast_transform.build_matrix(df, feature_list_behavioral)",
+    "model.predict",
+    "label_encoder.inverse_transform"
+  ],
+  "pi_files_needed": [
+    "model/config.py",
+    "model/features/feature_engineering.py",
+    "model/features/fast_transform.py",
+    "model/features/pcap_to_features.py",
+    "model/predictor.py  (FlatIDS)",
+    "controller/ids_runner.py  (live/replay entry point)",
+    "model/artifacts/flat_dtree_portagnostic.joblib",
+    "model/artifacts/label_encoder_flat.joblib",
+    "model/artifacts/feature_list_behavioral.json"
+  ],
+  "note": "Port-identity features are dropped so floods are detected on any port. Benign does NOT generalize across networks; treat benign predictions on a new network with care.",
+  "files": [
+    "flat_dtree_portagnostic.joblib",
+    "label_encoder_flat.joblib",
+    "feature_list_behavioral.json"
+  ]
+}

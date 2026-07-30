@@ -1,0 +1,507 @@
+{
+  "6c973bdd41926de3": {
+    "file": "Backdoor_Malware.pcap",
+    "label": "Backdoor_Malware",
+    "rows": 3218
+  },
+  "c19ae87f74f78bc2": {
+    "file": "BenignTraffic2.pcap",
+    "label": "BenignTraffic",
+    "rows": 10587
+  },
+  "5e29b6873c07f0c0": {
+    "file": "BenignTraffic3.pcap",
+    "label": "BenignTraffic",
+    "rows": 7972
+  },
+  "2475e211d20bb52e": {
+    "file": "DDoS-ACK_Fragmentation1.pcap",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 11995
+  },
+  "6def60a3ec1bfce2": {
+    "file": "DDoS-ACK_Fragmentation10.pcap",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 5792
+  },
+  "fc78b207eb57ff46": {
+    "file": "DDoS-ACK_Fragmentation11.pcap",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 10084
+  },
+  "a282159c5e4f3759": {
+    "file": "DDoS-ACK_Fragmentation12.pcap",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 6041
+  },
+  "c4ff9b5635dab035": {
+    "file": "DDoS-HTTP_Flood-.pcap",
+    "label": "DDoS-HTTP_Flood",
+    "rows": 14982
+  },
+  "82774ebea03f8f0e": {
+    "file": "DDoS-ICMP_Flood.pcap",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 14998
+  },
+  "80fc6005e0ccf3d8": {
+    "file": "DDoS-ICMP_Flood1.pcap",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 15000
+  },
+  "dde81a13874acd20": {
+    "file": "DDoS-ICMP_Flood10.pcap",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 15000
+  },
+  "4d1f2e0759fc763a": {
+    "file": "DDoS-ICMP_Flood11.pcap",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 14999
+  },
+  "e975802e465792c2": {
+    "file": "DDoS-ICMP_Flood12.pcap",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 14999
+  },
+  "ec52bc3c0e70df45": {
+    "file": "DDoS-ICMP_Flood13.pcap",
+    "label": "DDoS-ICMP_Flood",
+    "rows": 15000
+  },
+  "2ce736e791959cab": {
+    "file": "DDoS-ICMP_Fragmentation.pcap",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 14202
+  },
+  "dbc041ebd2b05568": {
+    "file": "DDoS-ICMP_Fragmentation1.pcap",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 6007
+  },
+  "2dfb7accdde5dcab": {
+    "file": "DDoS-ICMP_Fragmentation10.pcap",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 5684
+  },
+  "11dca023bcbde427": {
+    "file": "DDoS-ICMP_Fragmentation15.pcap",
+    "label": "DDoS-ICMP_Fragmentation",
+    "rows": 6223
+  },
+  "b64d09db1dc2bfa2": {
+    "file": "DDoS-PSHACK_Flood.pcap",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 14995
+  },
+  "d15bf8e681084411": {
+    "file": "DDoS-PSHACK_Flood1.pcap",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 15000
+  },
+  "6c38ccb4fd499f9c": {
+    "file": "DDoS-PSHACK_Flood12.pcap",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 14999
+  },
+  "682f110199b75a84": {
+    "file": "DDoS-PSHACK_Flood3.pcap",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 14999
+  },
+  "a78ab0fe65255e17": {
+    "file": "DDoS-PSHACK_Flood5.pcap",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 15000
+  },
+  "a7bd1d0e193ff8b6": {
+    "file": "DDoS-PSHACK_Flood7.pcap",
+    "label": "DDoS-PSHACK_Flood",
+    "rows": 14996
+  },
+  "76b26be059c7b75c": {
+    "file": "DDoS-RSTFINFlood.pcap",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 14986
+  },
+  "a8c1e911a5e92d38": {
+    "file": "DDoS-RSTFINFlood1.pcap",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 15000
+  },
+  "c783a570a319f8d3": {
+    "file": "DDoS-RSTFINFlood12.pcap",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 14999
+  },
+  "06f4169775d3c5cd": {
+    "file": "DDoS-RSTFINFlood14.pcap",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 14999
+  },
+  "e82079b63f7cbeb2": {
+    "file": "DDoS-RSTFINFlood7.pcap",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 14999
+  },
+  "e584e73b736790ac": {
+    "file": "DDoS-RSTFINFlood9.pcap",
+    "label": "DDoS-RSTFINFlood",
+    "rows": 15000
+  },
+  "ee66e8ff5078e13f": {
+    "file": "DDoS-SYN_Flood.pcap",
+    "label": "DDoS-SYN_Flood",
+    "rows": 14996
+  },
+  "ff44c7316518ddcd": {
+    "file": "DDoS-SYN_Flood1.pcap",
+    "label": "DDoS-SYN_Flood",
+    "rows": 14998
+  },
+  "c2a3555a4b802006": {
+    "file": "DDoS-SYN_Flood12.pcap",
+    "label": "DDoS-SYN_Flood",
+    "rows": 14999
+  },
+  "8bbbdd56bd60db73": {
+    "file": "DDoS-SYN_Flood15.pcap",
+    "label": "DDoS-SYN_Flood",
+    "rows": 14999
+  },
+  "aedcfa98fa0b7981": {
+    "file": "DDoS-SlowLoris.pcap",
+    "label": "DDoS-SlowLoris",
+    "rows": 14932
+  },
+  "996aa38d201dda7c": {
+    "file": "DDoS-SynonymousIP_Flood.pcap",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 14993
+  },
+  "d8b6fc162051ace6": {
+    "file": "DDoS-SynonymousIP_Flood11.pcap",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 15000
+  },
+  "c6bfb8a35849e3ec": {
+    "file": "DDoS-SynonymousIP_Flood3.pcap",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 14999
+  },
+  "e40ac1e6b5b6a5b8": {
+    "file": "DDoS-SynonymousIP_Flood4.pcap",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 14999
+  },
+  "9e31a1deb9d63bc9": {
+    "file": "DDoS-SynonymousIP_Flood6.pcap",
+    "label": "DDoS-SynonymousIP_Flood",
+    "rows": 15000
+  },
+  "3d1d44e16d240651": {
+    "file": "DDoS-TCP_Flood.pcap",
+    "label": "DDoS-TCP_Flood",
+    "rows": 15000
+  },
+  "57bc596d4f0314ef": {
+    "file": "DDoS-TCP_Flood14.pcap",
+    "label": "DDoS-TCP_Flood",
+    "rows": 14998
+  },
+  "6ffe6311e11181ee": {
+    "file": "DDoS-TCP_Flood17.pcap",
+    "label": "DDoS-TCP_Flood",
+    "rows": 14997
+  },
+  "1c24c82c00cf6881": {
+    "file": "DDoS-TCP_Flood3.pcap",
+    "label": "DDoS-TCP_Flood",
+    "rows": 14996
+  },
+  "66b9aa41c8400196": {
+    "file": "DDoS-TCP_Flood5.pcap",
+    "label": "DDoS-TCP_Flood",
+    "rows": 14999
+  },
+  "f38ed88ddd1768df": {
+    "file": "DDoS-TCP_Flood7.pcap",
+    "label": "DDoS-TCP_Flood",
+    "rows": 15000
+  },
+  "73621ad286858011": {
+    "file": "DDoS-UDP_Flood.pcap",
+    "label": "DDoS-UDP_Flood",
+    "rows": 14996
+  },
+  "4da1ef5b4dea3012": {
+    "file": "DDoS-UDP_Flood16.pcap",
+    "label": "DDoS-UDP_Flood",
+    "rows": 14999
+  },
+  "c0c41c67434c8e8f": {
+    "file": "DDoS-UDP_Flood18.pcap",
+    "label": "DDoS-UDP_Flood",
+    "rows": 14999
+  },
+  "d885bb527f2a4a01": {
+    "file": "DDoS-UDP_Flood2.pcap",
+    "label": "DDoS-UDP_Flood",
+    "rows": 14998
+  },
+  "5220d71a0fa15ec2": {
+    "file": "DDoS-UDP_Flood20.pcap",
+    "label": "DDoS-UDP_Flood",
+    "rows": 14998
+  },
+  "fe9a4efe4521f99b": {
+    "file": "DDoS-UDP_Fragmentation.pcap",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 11533
+  },
+  "6aa3f67e12c258d2": {
+    "file": "DDoS-UDP_Fragmentation10.pcap",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 6184
+  },
+  "3eedbf3dbad5bcdd": {
+    "file": "DDoS-UDP_Fragmentation2.pcap",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 7667
+  },
+  "3df207032e61b244": {
+    "file": "DDoS-UDP_Fragmentation8.pcap",
+    "label": "DDoS-UDP_Fragmentation",
+    "rows": 6191
+  },
+  "dc89b3a22b0fa373": {
+    "file": "DNS_Spoofing.pcap",
+    "label": "DNS_Spoofing",
+    "rows": 14718
+  },
+  "6b4ea1216b105062": {
+    "file": "DictionaryBruteForce.pcap",
+    "label": "DictionaryBruteForce",
+    "rows": 13066
+  },
+  "f11f448a20059712": {
+    "file": "DoS-HTTP_Flood.pcap",
+    "label": "DoS-HTTP_Flood",
+    "rows": 12550
+  },
+  "7160db6d26c06d45": {
+    "file": "DoS-HTTP_Flood1.pcap",
+    "label": "DoS-HTTP_Flood",
+    "rows": 14988
+  },
+  "71f129279b700fd6": {
+    "file": "DoS-SYN_Flood.pcap",
+    "label": "DoS-SYN_Flood",
+    "rows": 14999
+  },
+  "45cd601d614166ab": {
+    "file": "DoS-SYN_Flood3.pcap",
+    "label": "DoS-SYN_Flood",
+    "rows": 14998
+  },
+  "d5cfc308edd75cd6": {
+    "file": "DoS-SYN_Flood6.pcap",
+    "label": "DoS-SYN_Flood",
+    "rows": 14999
+  },
+  "5833d7cd50ec7abb": {
+    "file": "DoS-SYN_Flood7.pcap",
+    "label": "DoS-SYN_Flood",
+    "rows": 14999
+  },
+  "1959fec99cc57b70": {
+    "file": "DoS-TCP_Flood.pcap",
+    "label": "DoS-TCP_Flood",
+    "rows": 14974
+  },
+  "d73f36a25851b71e": {
+    "file": "DoS-TCP_Flood5.pcap",
+    "label": "DoS-TCP_Flood",
+    "rows": 14999
+  },
+  "ed03f3eacf667fe8": {
+    "file": "DoS-TCP_Flood8.pcap",
+    "label": "DoS-TCP_Flood",
+    "rows": 14999
+  },
+  "d17226092bdedd7b": {
+    "file": "DoS-TCP_Flood9.pcap",
+    "label": "DoS-TCP_Flood",
+    "rows": 14997
+  },
+  "3682c7fdf300ece4": {
+    "file": "DoS-UDP_Flood.pcap",
+    "label": "DoS-UDP_Flood",
+    "rows": 14996
+  },
+  "171835930f6d5b7d": {
+    "file": "DoS-UDP_Flood14.pcap",
+    "label": "DoS-UDP_Flood",
+    "rows": 15000
+  },
+  "21b1a6ab2496205f": {
+    "file": "DoS-UDP_Flood2.pcap",
+    "label": "DoS-UDP_Flood",
+    "rows": 14999
+  },
+  "ff3dc88b7832980c": {
+    "file": "DoS-UDP_Flood9.pcap",
+    "label": "DoS-UDP_Flood",
+    "rows": 14999
+  },
+  "609b6d56c576679c": {
+    "file": "MITM-ArpSpoofing.pcap",
+    "label": "MITM-ArpSpoofing",
+    "rows": 14994
+  },
+  "c657af236d3e89b9": {
+    "file": "MITM-ArpSpoofing1.pcap",
+    "label": "MITM-ArpSpoofing",
+    "rows": 14993
+  },
+  "d75e4ea4e4346f42": {
+    "file": "Mirai-greeth_flood1.pcap",
+    "label": "Mirai-greeth_flood",
+    "rows": 15000
+  },
+  "9eecd565c950ca11": {
+    "file": "Mirai-greeth_flood13.pcap",
+    "label": "Mirai-greeth_flood",
+    "rows": 9621
+  },
+  "cfc4c54815a07d21": {
+    "file": "Mirai-greeth_flood23.pcap",
+    "label": "Mirai-greeth_flood",
+    "rows": 8966
+  },
+  "50b3e7a63801ca26": {
+    "file": "Mirai-greeth_flood4.pcap",
+    "label": "Mirai-greeth_flood",
+    "rows": 9330
+  },
+  "67f34f24f8cafba5": {
+    "file": "Mirai-greeth_flood7.pcap",
+    "label": "Mirai-greeth_flood",
+    "rows": 8919
+  },
+  "c19627b3863dbb59": {
+    "file": "Mirai-greeth_flood9.pcap",
+    "label": "Mirai-greeth_flood",
+    "rows": 10090
+  },
+  "89822532868fcc60": {
+    "file": "Mirai-greip_flood1.pcap",
+    "label": "Mirai-greip_flood",
+    "rows": 14996
+  },
+  "abd4c9dbf168218b": {
+    "file": "Mirai-greip_flood16.pcap",
+    "label": "Mirai-greip_flood",
+    "rows": 15001
+  },
+  "ec6582f1ba8c1ff2": {
+    "file": "Mirai-greip_flood19.pcap",
+    "label": "Mirai-greip_flood",
+    "rows": 14994
+  },
+  "b57e8cfba9bcc466": {
+    "file": "Mirai-greip_flood20.pcap",
+    "label": "Mirai-greip_flood",
+    "rows": 9459
+  },
+  "47dc80173f69f9ac": {
+    "file": "Mirai-greip_flood9.pcap",
+    "label": "Mirai-greip_flood",
+    "rows": 11831
+  },
+  "4cde61db2d37d5c6": {
+    "file": "Mirai-udpplain1.pcap",
+    "label": "Mirai-udpplain",
+    "rows": 14987
+  },
+  "d162815d7b198760": {
+    "file": "Mirai-udpplain12.pcap",
+    "label": "Mirai-udpplain",
+    "rows": 14995
+  },
+  "070c4ab6629a4b83": {
+    "file": "Mirai-udpplain13.pcap",
+    "label": "Mirai-udpplain",
+    "rows": 9708
+  },
+  "dc64bb0ee9bbc25b": {
+    "file": "Mirai-udpplain22.pcap",
+    "label": "Mirai-udpplain",
+    "rows": 9554
+  },
+  "9cc22b517ca15aa9": {
+    "file": "Mirai-udpplain8.pcap",
+    "label": "Mirai-udpplain",
+    "rows": 12189
+  },
+  "626d1b0b40a23089": {
+    "file": "Recon-HostDiscovery.pcap",
+    "label": "Recon-HostDiscovery",
+    "rows": 14930
+  },
+  "be2706ae728fa714": {
+    "file": "Recon-OSScan.pcap",
+    "label": "Recon-OSScan",
+    "rows": 14888
+  },
+  "3f5973631ea1762a": {
+    "file": "Recon-PingSweep.pcap",
+    "label": "Recon-PingSweep",
+    "rows": 2262
+  },
+  "cf06296bd776dc81": {
+    "file": "Recon-PortScan.pcap",
+    "label": "Recon-PortScan",
+    "rows": 14830
+  },
+  "a9582669c2b8f85d": {
+    "file": "SqlInjection.pcap",
+    "label": "SqlInjection",
+    "rows": 5245
+  },
+  "bfc9072a3fb114b9": {
+    "file": "Uploading_Attack.pcap",
+    "label": "Uploading_Attack",
+    "rows": 1252
+  },
+  "9983566416d62bc7": {
+    "file": "VulnerabilityScan.pcap",
+    "label": "VulnerabilityScan",
+    "rows": 14877
+  },
+  "c381d626854333ef": {
+    "file": "XSS.pcap",
+    "label": "XSS",
+    "rows": 3846
+  },
+  "b245b39a499a1c5c": {
+    "file": "benign.pcap",
+    "label": "BenignTraffic",
+    "rows": 14716
+  },
+  "9e578913a6696f6a": {
+    "file": "browserhijacking.pcap",
+    "label": "BrowserHijacking",
+    "rows": 5859
+  },
+  "0750f72fc6a39185": {
+    "file": "commandinjection.pcap",
+    "label": "CommandInjection",
+    "rows": 5409
+  },
+  "24d5acd9009bf71c": {
+    "file": "ddos_ack_frag.pcap",
+    "label": "DDoS-ACK_Fragmentation",
+    "rows": 14988
+  }
+}
