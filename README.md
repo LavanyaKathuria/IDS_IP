@@ -292,4 +292,4 @@ the attack traffic — run it on the victim or on a SPAN/mirror port. See
 
 ---
 
-_Detailed docs in [`docs/`](docs/); the formal project report is in [`report/`](report/)._
+the formal project report is in [`report/`](report/)._
